@@ -1,0 +1,4 @@
+# Vite's bundler (esbuild) needs its install script to place a native binary.
+# pnpm blocks dependency build scripts by default, so we allow this one explicitly.
+allowBuilds:
+  esbuild: true
